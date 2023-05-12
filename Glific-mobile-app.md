@@ -1,5 +1,3 @@
-## GovTech Context
-
 
 ## Product Explanation
 
@@ -32,6 +30,7 @@ The first version will contain the following features:
 ## Learning Path
 
 API documentation : https://api.glific.com/
+
 User documentation : https://glific.github.io/docs
 
 Category | Rating
