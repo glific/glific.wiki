@@ -2,7 +2,6 @@
 ## Product Explanation
 
 Glific is a WhatsApp based open source 2-way communication platform for NGOs to have conversations with their community.
-
 We want to solve the problem of NGOs’ program delivery with Glific, that NGOs use to engage with their beneficiaries, distribute content, provide useful information at their pace & get feedback.
 
 It enables NGOs to launch their programs in a chabot format quickly, cost-effectively and at scale.
