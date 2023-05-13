@@ -9,6 +9,7 @@ It enables NGOs to launch their programs in a chabot format quickly, cost-effect
 
 ## Project ideas
 
+- [Authentication and chat screen for the mobile app](https://github.com/glific/mobile/issues/1)
 
 |  Tech stack | React Native, Typescript  |  
 |---|---|
