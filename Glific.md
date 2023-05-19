@@ -14,4 +14,15 @@ It enables NGOs to launch their programs in a chabot format quickly, cost-effect
 |---|---|
 | Issue link  | https://github.com/glific/mobile/issues/1  |  
 
+- [Internal dashboard enhancements](https://github.com/glific/glific/issues/2790)
+
+|  Tech stack | Elixir, Liveview |  
+|---|---|
+| Issue link  | https://github.com/glific/glific/issues/2790  |  
+
+- [Integrate with a subscription based billing system](https://github.com/glific/glific/issues/2794)
+
+|  Tech stack | Elixir |  
+|---|---|
+| Issue link  | https://github.com/glific/glific/issues/2794  |  
 
